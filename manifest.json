@@ -1,0 +1,19 @@
+{
+    "id": "a6cdb8c0-3530-426c-a6fe-4ad3472e9b45",
+    "version": "1.0.0",
+    "platform": "all",
+    "arch": "all",
+    "name": "Eagle Auto Classifier",
+    "logo": "/logo.png",
+    "keywords": [],
+    "devTools": false,
+    "main": {
+        "serviceMode": false,
+        "url": "index.html",
+        "width": 1600,
+        "height": 1000,
+        "resizable": true,
+        "minWidth": 640,
+        "minHeight": 480
+    }
+}

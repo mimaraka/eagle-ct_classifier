@@ -1,0 +1,12 @@
+{
+  "name": "eagle-auto-classifier",
+  "version": "1.0.0",
+  "description": "Eagle用自動分類プラグイン",
+  "main": "index.html",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "license": "ISC"
+}

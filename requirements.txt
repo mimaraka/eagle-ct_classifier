@@ -1,0 +1,5 @@
+onnxruntime-gpu==1.24.2
+Pillow==12.1.1
+numpy==1.26.4
+torch==2.0.1+cu118
+torchvision==0.15.2+cu118
