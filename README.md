@@ -1,4 +1,4 @@
-# Eagle Auto Classifier
+# Eagle CT Classifier
 
 Eagle の未分類画像を、`camie-tagger` による画像タグ推論と LLM によるキャラクター名マッピングを組み合わせて、既存のキャラクターフォルダへ分類するための Window Plugin です。
 
